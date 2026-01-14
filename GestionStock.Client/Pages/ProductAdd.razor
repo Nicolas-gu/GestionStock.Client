@@ -1,0 +1,23 @@
+﻿@page "/product/add"
+
+<p>Page d'ajout d'un article</p>
+
+@* Balise nécessaire pour les formulaires *@
+
+<EditForm Model="_form" @OnValidSubmit="OnSubmit">
+    <MudGrid>
+        <MudItem></MudItem>
+
+
+    </MudGrid>
+    
+    <MudButton
+        ButtonType="ButtonType.Submit"
+        Color="Color.Info"
+        Variant="Variant.Filled"
+        Size="Size.Medium"
+        EndIcon="@Icons.Material.Filled.Save"
+    >Ajouter</MudButton>
+
+
+</EditForm>
